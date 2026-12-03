@@ -1,0 +1,31 @@
+
+{
+  "schemaVersion": 1,
+  "id": "rhs_antikb",
+  "version": "${version}",
+  "name": "Anti KB",
+  "description": "Client-side Anti KB mod.",
+  "authors": [],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.rhs.antikb.AntiKbClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "antikb.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "fabric-api": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "hidden": true
+    }
+  }
+}
